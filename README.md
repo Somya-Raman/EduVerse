@@ -394,6 +394,6 @@ If you like this project,
 
 <div align="center">
 
-### Made with ❤️ by Sonu Sahani
+### Made with ❤️ by Somya Raman
 
 </div>
